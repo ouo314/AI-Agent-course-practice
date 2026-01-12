@@ -1,0 +1,4 @@
+neurokit2
+pandas
+matplotlib
+numpy<2.0
